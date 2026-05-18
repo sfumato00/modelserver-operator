@@ -165,7 +165,7 @@ Expected: one node, STATUS=Ready.
 cd /Users/l/repos/labs/k8s-lab/lab
 
 # Initialize the module (use your own domain)
-kubebuilder init --domain inference.lab --repo github.com/yourname/modelserver-operator
+kubebuilder init --domain inference.lab --repo github.com/sfumato00/modelserver-operator
 
 # Create the API and controller
 kubebuilder create api \

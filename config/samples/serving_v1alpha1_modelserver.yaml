@@ -1,0 +1,9 @@
+apiVersion: serving.inference.lab/v1alpha1
+kind: ModelServer
+metadata:
+  labels:
+    app.kubernetes.io/name: lab
+    app.kubernetes.io/managed-by: kustomize
+  name: modelserver-sample
+spec:
+  # TODO(user): Add fields here
